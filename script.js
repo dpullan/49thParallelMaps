@@ -7,3 +7,8 @@ window.addEventListener("DOMContentLoaded", () => {
     }, 1000);
 
 });
+
+function toggleNav() {
+	let nav = document.getElementById("nav-links");
+	nav.style.display = (nav.style.display === "none") ? "flex" : "none";
+}

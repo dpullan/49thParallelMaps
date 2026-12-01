@@ -9,6 +9,13 @@ body {
     font-family: Arial, sans-serif;
 }
 
+h1 {
+	font-family: Arial, sans-serif;
+	font-size: 2em;
+	font-weight: 400;
+	text-align: center;
+}
+
 /* Navbar positioning */
 
 .navbar {
@@ -26,13 +33,17 @@ body {
     width: 4.5rem;
     height: 4.5rem;
     border-radius: 50%;
-    background-color: #222222;
+    background-color: #3A506B;
     display: flex;
     align-items: center;
     justify-content: center;
     overflow: hidden;
     flex-shrink: 0;
     z-index: 2;
+}
+
+.logo:hover {
+	cursor: pointer;
 }
 
 .logo img {
@@ -46,8 +57,8 @@ body {
 .nav-links {
     display: flex;
     align-items: center;
-    background-color: #f2f2f2;
-    border-radius: 0 1em 1em 0;
+    background-color: #3A506B;
+    border-radius: 1em 1em 1em 1em;
     overflow: hidden;
     opacity: 0;
     transform: translateX(-35px);
@@ -58,7 +69,7 @@ body {
 
 .nav-links a {
     text-decoration: none;
-    color: #222222;
+    color: #FEFAF3;
     font-size: 1em;
     font-weight: 500;
     padding: 1rem 1rem;
@@ -67,7 +78,7 @@ body {
 }
 
 .nav-links a:hover {
-    background-color: #222222;
+    background-color: #1C2541;
     color: #ffffff;
 }
 
@@ -107,6 +118,13 @@ body {
 
     border: none;
     display: block;
+}
+
+.repoTitle {
+	display: flex;
+	justify-content: center;
+	align-items: center;
+	margin-top: 2em;
 }
 
 @media screen and (max-width: 600px) {
@@ -171,6 +189,22 @@ body {
             transform: translateY(0);
         }
     }
+	
+	.repoTitle {
+		display: flex;
+		justify-content: right;
+		align-items: right;
+		margin-top: 2em;
+		margin-right: 2em;
+	}
+	
+	h1 {
+		font-family: Arial, sans-serif;
+		font-size: 1em;
+		font-weight: 600;
+		text-align: center;
+	}
+	
 	
 	/* Keep the map fixed behind everything */
 	.map-container {
